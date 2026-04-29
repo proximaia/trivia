@@ -14,7 +14,7 @@ export default function Home() {
     }
 
     // Check backend status with cache-busting
-    fetch(`http://localhost:3001/api/auth-status?t=${Date.now()}`)
+    fetch(`/api/auth-status?t=${Date.now()}`)
       .then(r => r.json())
       .then(data => {
         console.log('[AUTH] Status verificado:', data.authenticated);
@@ -27,7 +27,7 @@ export default function Home() {
   }, [location]);
 
   const handleSpotifyLogin = () => {
-    window.location.href = 'http://localhost:3001/login';
+    window.location.href = '/login';
   };
 
   return (
@@ -72,7 +72,7 @@ export default function Home() {
             <p style={{ color: '#1DB954' }}>✅ Conectado ao Spotify</p>
             <button 
               onClick={() => {
-                fetch('http://localhost:3001/api/logout').then(() => setAuthStatus(false));
+                fetch('/api/logout').then(() => setAuthStatus(false));
               }}
               style={{ background: 'none', border: 'none', color: 'var(--text-muted)', textDecoration: 'underline', cursor: 'pointer', fontSize: '0.8rem' }}
             >

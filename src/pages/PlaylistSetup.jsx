@@ -50,7 +50,7 @@ export default function PlaylistSetup() {
   const loadUserPlaylists = async () => {
     try {
       setLoading(true);
-      const response = await fetch('http://localhost:3001/api/me/playlists');
+      const response = await fetch('/api/me/playlists');
       const data = await response.json();
       if (data.error) throw new Error(data.message);
       setPlaylists(data.playlists || []);
