@@ -1,0 +1,58 @@
+{
+  "5cwCW4r6ybpSiHWMpMKHoJ": [
+    {
+      "question": "No refrão, o que 'nós dois' (Just the two of us) estão construindo juntos?",
+      "options": [
+        "Uma base sólida",
+        "Castelos no céu",
+        "Grandes sonhos",
+        "Uma ponte para o futuro"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O refrão claramente menciona 'Building them castles in the sky', ou seja, construindo castelos no céu.",
+      "lyricContext": "Just the two of us / Building them castles in the sky",
+      "usageCount": 0
+    },
+    {
+      "question": "De acordo com o segundo verso, qual é o conselho sobre esperar demais por 'coisas boas'?",
+      "options": [
+        "As coisas boas sempre vêm para quem espera pacientemente",
+        "Quem espera demais pode perder a oportunidade, é preciso ir atrás",
+        "A espera prolongada faz as flores crescerem",
+        "Boas coisas virão se você apenas esperar sem agir"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A letra afirma 'Good things might come to those who wait / Not to those who wait too late / We gotta go for all we know', sugerindo que esperar demais (too late) não é o ideal e é preciso agir.",
+      "lyricContext": "Good things might come to those who wait / Not to those who wait too late / We gotta go for all we know",
+      "usageCount": 0
+    }
+  ],
+  "6i81qFkru6Kj1IEsB7KNp2": [
+    {
+      "question": "No refrão 'Did I say that I need you? Did I say that I want you? Oh, if I didn't, I'm a fool, you see', o que o eu lírico lamenta ou expressa?",
+      "options": [
+        "A dificuldade em perdoar seus próprios erros.",
+        "Não ter expressado suficientemente seus sentimentos de necessidade e desejo pela pessoa amada.",
+        "A incerteza sobre os sentimentos da outra pessoa.",
+        "A incapacidade de comprometer-se em um relacionamento."
+      ],
+      "correctAnswer": 1,
+      "explanation": "As perguntas retóricas e a afirmação 'if I didn't, I'm a fool' indicam um arrependimento por talvez não ter verbalizado o quanto a pessoa é importante para ele.",
+      "lyricContext": "Did I say that I need you? Did I say that I want you? Oh, if I didn't, I'm a fool, you see",
+      "usageCount": 0
+    },
+    {
+      "question": "Qual é a declaração final do eu lírico em relação à pessoa amada no 'Outro' da música?",
+      "options": [
+        "Uma promessa de esquecer as mágoas passadas.",
+        "Um desejo de viver o presente sem pensar no futuro.",
+        "Um pedido para ser abraçado até a morte e a esperança de reencontro após ela.",
+        "Uma reflexão sobre a natureza efêmera do amor."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A letra 'Oh, hold me 'til I die, meet you on the other side' expressa um desejo de conexão eterna e a esperança de um reencontro após a morte.",
+      "lyricContext": "Oh, hold me 'til I die, meet you on the other side",
+      "usageCount": 0
+    }
+  ]
+}
