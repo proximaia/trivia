@@ -28,12 +28,12 @@ app.use((req, res, next) => {
 let userAccessToken = '';
 
 // AI Config
-const GEMINI_KEY = 'AIzaSyBLHJhOKhFcY4oqXC2NeFC4hFr9EvWrfOw';
+const GEMINI_KEY = process.env.GEMINI_KEY || '';
 const genAI = new GoogleGenerativeAI(GEMINI_KEY);
 const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
 
 // Genius API Credentials
-const GENIUS_ACCESS_TOKEN = '2BUtW3bApVIQBJwhS32YSQJ1f2X1poE_hm5cEQZR1Vt5luWAAqpu5R3rTo03Xu2o';
+const GENIUS_ACCESS_TOKEN = process.env.GENIUS_ACCESS_TOKEN || '';
 
 // Persistência
 const LYRICS_CACHE_FILE = path.join(process.cwd(), 'lyrics_cache.json');
