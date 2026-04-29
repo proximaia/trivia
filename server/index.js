@@ -13,7 +13,7 @@ const PORT = process.env.PORT || 3001;
 // ---- Config ----
 const SPOTIFY_CLIENT_ID = process.env.SPOTIFY_CLIENT_ID || 'da429195d9db48febb08ca2871230447';
 const SPOTIFY_CLIENT_SECRET = process.env.SPOTIFY_CLIENT_SECRET || '4f436e51522149f88243eae319926cc4';
-const REDIRECT_URI = 'http://127.0.0.1:3001/callback';
+const REDIRECT_URI = 'https://proximaia.com.br:8080/callback';
 const SP_DC = 'AQBRoYUp37pH9p7AOBXixhuRTUFjlXj9YN4tp5_XfXpBYHPOaWpy2DNGGnylpNgRanjRP5IzoXmoKPXmk64ObsqZttogUT06hOx7Bz8_WjFmbyQQGSOjGbVtPhQivdDAY59v7XGHN6eimvNinLTboM1fnder74N8nDy8nif6VICa-AKDxMPtPZYTuzCyqYWyVANTRL2XLgieUZW2H6hWPEwJGyYE0MjXCM_ctu8i4FAOV67B10dPU3HP02I9TAYQEwR0rzl9kPh4hwE'.trim();
 
 app.use(cors());
@@ -111,13 +111,13 @@ app.get('/callback', async (req, res) => {
     if (data.access_token) {
       userAccessToken = data.access_token;
       // Redirect back to frontend with a success flag
-      res.redirect('http://localhost:5173/#/?auth=success');
+      res.redirect('https://proximaia.com.br:8080/#/?auth=success');
     } else {
-      res.redirect('http://localhost:5173/#/?auth=failed');
+      res.redirect('https://proximaia.com.br:8080/#/?auth=failed');
     }
   } catch (err) {
     console.error('Auth error:', err);
-    res.redirect('http://localhost:5173/#/?auth=error');
+    res.redirect('https://proximaia.com.br:8080/#/?auth=error');
   }
 });
 
